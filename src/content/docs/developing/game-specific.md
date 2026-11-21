@@ -10,8 +10,8 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | Project | Type | Found | Description |
 | --- | --- | --- | --- |
 | [Azimn / frankenstein-village](https://github.com/Azimn/frankenstein-village) | Game | 2026-10 | Design workspace for a persistent text world (MUD) for mixed AI and human players, built on Evennia; early design stage |
+| [ccicco / time-it](https://github.com/ccicco/time-it) | Client | 2026-11 | Terminal MUD client for TimeMUD written in C++20 with ncurses, aimed at Termux |
 | [DaBurgermeista / MudForge-Icesus-Plugins](https://github.com/DaBurgermeista/MudForge-Icesus-Plugins) | Plugin | 2026-10 | Lua plugin set for the MudForge client, built for the MUD Icesus |
-| [Desedaft-Dev / Triad3ds](https://github.com/Desedaft-Dev/Triad3ds) | Client | 2026-08 | A Nintendo 3DS homebrew telnet client for TriadCity MUD |
 | [dikumud-hermes-agent](https://github.com/cnicholson-dev/dikumud-hermes-agent) | Tool | 2026-08 | AI agent that plays the original 1991 DikuMUD by driving TinTin++ over a PTY |
 | [dr-companion](https://github.com/dancockrell/dr-companion) | Tool | 2026-08 | Desktop control panel for the DragonRealms Lich automation script |
 | [dr-genie-settings](https://github.com/dancockrell/dr-genie-settings) | Plugin | 2026-08 | Highlights and sounds config for a new DragonRealms character on the Genie 4 client |
@@ -33,15 +33,15 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [Patras93 / soulbound-soundpack](https://github.com/Patras93/soulbound-soundpack) | Plugin | 2026-11 | Sound effects pack (OGG audio) for the Generic MUD client, tuned to Soulbound; Polish docs |
 | [Peptobiscotte / MUD](https://github.com/Peptobiscotte/MUD) | Game | 2026-11 | Go MUD server with CLI and Fyne GUI clients over a custom TCP protocol, RFC 42TAP |
 | [rparrett / mudmud-test-mud](https://github.com/rparrett/mudmud-test-mud) | Tool | 2026-08 | Ephemeral Python MUD server for testing how a client handles telnet, including malformed input |
+| [scottcmLFC20 / shattered-realms-clients](https://github.com/scottcmLFC20/shattered-realms-clients) | Plugin | 2026-11 | GMCP add-ons for Mudlet and MUSHclient for the Shattered Realms MUD |
 | [seikichin / -mud](https://github.com/seikichin/-mud) | Game | 2026-09 | Mudlib for 风云2005 (FY2005), a Chinese wuxia MUD, ported to FluffOS with MXP/GMCP support; docs in Chinese |
 | [shanebe-ai / Gallowmere](https://github.com/shanebe-ai/Gallowmere) | Game | 2026-10 | Dark fantasy MUD set in one walled river town, playable in a browser terminal or over telnet; LLM-voiced NPCs remember each player |
 | [skyphusion-labs / hollow-grid-py](https://github.com/skyphusion-labs/hollow-grid-py) | Server | 2026-07 | Python world-server node for The Hollow Grid federated MUD network |
-| [Solvely-Colin / Aardwolf-Mud](https://github.com/Solvely-Colin/Aardwolf-Mud) | Plugin | 2026-08 | MUSHclient and MudForge plugins for Aardwolf |
 | [Summer-MUD](https://github.com/MayC1337/Summer-MUD) | Game | 2026-08 | Single-player MUD about a Chinese student's final month before the college entrance exam; a C++ university course project |
+| [szluyu99 / mud](https://github.com/szluyu99/mud) | Game | 2026-11 | Eight classic Chinese MUDs ported from GBK/MudOS to the current FluffOS driver, runnable with Docker or in a browser |
 | [The-Keystone](https://github.com/WickedMediaSolutions/The-Keystone) | Server | 2026-09 | Server codebase for the MUD Rites of Passage: The Keystone, built on Evennia |
 | [TheBigMudowski](https://github.com/oldirtdog/TheBigMudowski) | Game | 2026-09 | Telnet MUD themed around The Big Lebowski; pick a class (The Dude, Walter, Donny) and walk a small text world |
 | [turing-lucas / mud-valinor-client-beta](https://github.com/turing-lucas/mud-valinor-client-beta) | Client | 2026-10 | Beta terminal client for the Valinor MUD, built in Python with curses |
-| [v9-Control-for-MudBringer](https://github.com/valkesorcio/v9-Control-for-MudBringer) | Plugin | 2026-08 | Script pack for the MudBringer client for coordinating multiple game sessions |
 | [volundmush / convergence](https://github.com/volundmush/convergence) | Game | 2026-10 | TypeScript/Deno MUSH server with TinyMUX-style softcode; the UrsaMU engine monorepo, not a playable game |
 | [wengweng0312 / altar-aeon-mush-client-translation](https://github.com/wengweng0312/altar-aeon-mush-client-translation) | Plugin | 2026-10 | MUSHclient plugin that translates Alter Aeon output into Chinese for NVDA; still being organized for safe release, no auto-updater yet |
 | [Xenochi-vibe / typesekai-mudlet](https://github.com/Xenochi-vibe/typesekai-mudlet) | Plugin | 2026-10 | Mudlet mapper package with the whole TypeSekai MUD map, kept centred on you via GMCP |

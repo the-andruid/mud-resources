@@ -49,6 +49,7 @@ Miscellaneous tools useful for MU* development:
 - [mushy-peas](https://github.com/ctoth/mushy-peas) - Python toolkit for reading, writing, inspecting, and round-tripping PennMUSH database files
 - [nelib](https://github.com/ayder/nelib) - Library and CLI for mapping non-Euclidean MUD rooms; tracks compass and vertical connections in both directions (Go)
 - [nvim-lambdamoo](https://github.com/kruton/nvim-lambdamoo) - Neovim plugin for editing LambdaMOO verbs and objects through a virtual filesystem, works with any LambdaMOO instance over WebDAV
+- [pachimudeditor](https://github.com/ellethee/pachimudeditor) - Web editor for pachimud worlds and, via adapters, other MUDs such as basedmud and dikumod; docs in Italian (Python)
 - [tree-sitter-lambdamoo](https://github.com/kruton/tree-sitter-lambdamoo) - Tree-sitter grammar and parser for the LambdaMOO scripting language
 - [ttyscan](https://github.com/jquast/ttyscan) - Queries a terminal emulator for its type, size, and capabilities via XTGETTCAP
 - [vscode-lambdamoo](https://github.com/kruton/vscode-lambdamoo) - VS Code language support extension for LambdaMOO
