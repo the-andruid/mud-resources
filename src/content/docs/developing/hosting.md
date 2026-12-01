@@ -1,6 +1,6 @@
 ---
 title: Hosting Services
-description: Free, paid, and cloud hosting options for running your MU* online.
+description: Free, paid, and cloud hosting options for running your MU* online, plus retired hosts listed for historical reference.
 ---
 
 Hosting options for multi-user (MU*) games.

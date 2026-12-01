@@ -1,6 +1,6 @@
 ---
 title: Building
-description: Tools and references for designing rooms, areas, and player experiences in MU*s.
+description: Tools and references for building and designing rooms, areas, and player experiences in multi-user (MU*) games.
 ---
 
 Tools and references for designing rooms, areas, and player experiences in multi-user (MU*) games.

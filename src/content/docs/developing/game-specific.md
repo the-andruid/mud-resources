@@ -10,9 +10,7 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | Project | Type | Found | Description |
 | --- | --- | --- | --- |
 | [Azimn / frankenstein-village](https://github.com/Azimn/frankenstein-village) | Game | 2026-10 | Design workspace for a persistent text world (MUD) for mixed AI and human players, built on Evennia; early design stage |
-| [ccicco / time-it](https://github.com/ccicco/time-it) | Client | 2026-11 | Terminal MUD client for TimeMUD written in C++20 with ncurses, aimed at Termux |
 | [DaBurgermeista / MudForge-Icesus-Plugins](https://github.com/DaBurgermeista/MudForge-Icesus-Plugins) | Plugin | 2026-10 | Lua plugin set for the MudForge client, built for the MUD Icesus |
-| [dikumud-hermes-agent](https://github.com/cnicholson-dev/dikumud-hermes-agent) | Tool | 2026-08 | AI agent that plays the original 1991 DikuMUD by driving TinTin++ over a PTY |
 | [dr-companion](https://github.com/dancockrell/dr-companion) | Tool | 2026-08 | Desktop control panel for the DragonRealms Lich automation script |
 | [dr-genie-settings](https://github.com/dancockrell/dr-genie-settings) | Plugin | 2026-08 | Highlights and sounds config for a new DragonRealms character on the Genie 4 client |
 | [drewp2022 / nomad-dungeon](https://github.com/drewp2022/nomad-dungeon) | Game | 2026-09 | Persistent multiplayer fantasy dungeon game for NomadNet, using each player's LXMF address as their permanent ID |
@@ -25,6 +23,7 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [kheppel71 / Eldoria](https://github.com/kheppel71/Eldoria) | Game | 2026-11 | Evennia-based fantasy MUD that reimplements the mechanics of classic Nightmare LPmud |
 | [kruton / lambdamoo-mcp](https://github.com/kruton/lambdamoo-mcp) | Tool | 2026-08 | MCP server giving coding agents semantic search over a LambdaMOO core database |
 | [LuminariMUD / luminariweb](https://github.com/LuminariMUD/luminariweb) | Client | 2026-07 | Browser client for LuminariMUD-compatible games; bridges to telnet and drives its display from MSDP |
+| [Mindwiped / Nebbie-Arcane-MUD-client](https://github.com/Mindwiped/Nebbie-Arcane-MUD-client) | Client | 2026-11 | Desktop MUD client made specifically for Nebbie Arcane, not a generic client; README targets macOS, Windows untested |
 | [mudlet-packages](https://github.com/Ailoman/mudlet-packages) | Plugin | 2026-08 | Mudlet package collection for Icesus MUD |
 | [MudPilot / MudPilot](https://github.com/MudPilot/MudPilot) | Client | 2026-11 | MegaMUD-style automation client for MajorMUD with MME (MajorMUD Explorer) built in; distributed as a Windows zip from Releases |
 | [narixsu / dragonball-infinite-chaos](https://github.com/narixsu/dragonball-infinite-chaos) | Client | 2026-10 | Desktop MUD client preset to one server, malls-prada.tun.ply.gg:43666, for Dragonball: Infinite Chaos |
@@ -32,10 +31,10 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [Nindomud](https://github.com/Biran1988/Nindomud) | Server | 2026-09 | Naruto-inspired multiplayer text RPG in Python with SMAUG-style builder commands and jutsu-based combat |
 | [Patras93 / soulbound-soundpack](https://github.com/Patras93/soulbound-soundpack) | Plugin | 2026-11 | Sound effects pack (OGG audio) for the Generic MUD client, tuned to Soulbound; Polish docs |
 | [Peptobiscotte / MUD](https://github.com/Peptobiscotte/MUD) | Game | 2026-11 | Go MUD server with CLI and Fyne GUI clients over a custom TCP protocol, RFC 42TAP |
-| [rparrett / mudmud-test-mud](https://github.com/rparrett/mudmud-test-mud) | Tool | 2026-08 | Ephemeral Python MUD server for testing how a client handles telnet, including malformed input |
 | [scottcmLFC20 / shattered-realms-clients](https://github.com/scottcmLFC20/shattered-realms-clients) | Plugin | 2026-11 | GMCP add-ons for Mudlet and MUSHclient for the Shattered Realms MUD |
 | [seikichin / -mud](https://github.com/seikichin/-mud) | Game | 2026-09 | Mudlib for 风云2005 (FY2005), a Chinese wuxia MUD, ported to FluffOS with MXP/GMCP support; docs in Chinese |
 | [shanebe-ai / Gallowmere](https://github.com/shanebe-ai/Gallowmere) | Game | 2026-10 | Dark fantasy MUD set in one walled river town, playable in a browser terminal or over telnet; LLM-voiced NPCs remember each player |
+| [shuteye4220 / AlterAeonBtSpeakClient](https://github.com/shuteye4220/AlterAeonBtSpeakClient) | Client | 2026-11 | Python client that runs the MUSH-Z sound pack's Lua scripts for Alter Aeon on a BTSpeak, with speech and braille output |
 | [skyphusion-labs / hollow-grid-py](https://github.com/skyphusion-labs/hollow-grid-py) | Server | 2026-07 | Python world-server node for The Hollow Grid federated MUD network |
 | [Summer-MUD](https://github.com/MayC1337/Summer-MUD) | Game | 2026-08 | Single-player MUD about a Chinese student's final month before the college entrance exam; a C++ university course project |
 | [szluyu99 / mud](https://github.com/szluyu99/mud) | Game | 2026-11 | Eight classic Chinese MUDs ported from GBK/MudOS to the current FluffOS driver, runnable with Docker or in a browser |

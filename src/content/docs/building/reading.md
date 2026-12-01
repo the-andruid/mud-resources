@@ -1,6 +1,6 @@
 ---
 title: Recommended Reading
-description: Articles, research, and books recommended for anyone who plays, designs, or builds MU* games.
+description: Articles, research, reports, and books recommended for anyone who plays, designs, or builds multi-user (MU*) games.
 ---
 
 Recommended reading for players and game designers.

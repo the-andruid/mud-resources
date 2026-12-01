@@ -1,6 +1,6 @@
 ---
 title: Accessibility
-description: Tools, tips, and case studies for making MU* more accessible - especially for screen reader users.
+description: Tools, tips, communities, and case studies for making MU* more accessible - especially for screen reader users.
 ---
 
 Tools and tips for making multi-user (MU*) games more accessible.

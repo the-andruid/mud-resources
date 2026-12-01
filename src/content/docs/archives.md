@@ -1,6 +1,6 @@
 ---
 title: Archives & Historical Writings
-description: Classic books, magazines, and developer writings from and about the history of MU*s.
+description: Classic books, magazines, essays, and developer writings from and about the history of MU*s, from period guides to modern retrospectives.
 ---
 
 Links to various sources from the '80s, '90s, and early 2000s, as well as more recent works that cover the history of those days.

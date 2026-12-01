@@ -1,6 +1,6 @@
 ---
 title: Protocols & Technical References
-description: GMCP, MSSP, MUD standards, and other protocol documentation for MUD developers.
+description: GMCP, MSSP, MUD standards, and other protocol documentation for MUD developers, plus some useful development tools.
 ---
 
 Information on protocols and standards used by developers, plus some useful tools.
@@ -34,10 +34,13 @@ Miscellaneous tools useful for MU* development:
 - [evennia-mob-spawner](https://github.com/FullCircleMUD/evennia-mob-spawner) - Declarative YAML-driven mob spawn system for Evennia (Python)
 - [evennia-scaling](https://github.com/FullCircleMUD/evennia-scaling) - Library to move a character between independent Evennia instances that share nothing, each with its own database; early stage (Python)
 - [lambdamoo-code-mode](https://github.com/kruton/lambdamoo-code-mode) - Emacs major mode for editing LambdaMOO verb code
+- [libmxp](https://github.com/taranion/libmxp) - Java library implementing the MUD eXtension Protocol (MXP) (Java)
 - [lpcvm](https://github.com/taedlar/lpcvm) - Sandboxed virtual machine for an LPC-like language, built on LPMud's blueprints and clones model (C++)
 - [MarkupString](https://github.com/SharpMUSH/MarkupString) - Library for immutable styled text that renders one value to ANSI, HTML, Pueblo, MXP, BBCode, or plain text (C#)
 - [moo-lsp-rs](https://github.com/kruton/moo-lsp-rs) - Language server for LambdaMOO
+- [mudauth](https://github.com/StickMUD/mudauth) - OAuth sign-in broker for MUDs that speak the GMCP Authentication standard, so players can log in with an existing account (Python)
 - [MUDBOX](https://mudbox.frenzykitty.workers.dev/) - MUD mapping and dialog tool
+- [mudclarity](https://github.com/rezalas/mudclarity) - Visualization tool for MUD area files (Odin)
 - [mudclient-test-server](https://github.com/Cryosphere-MUD/mudclient-test-server) - Menu-based test server for exercising MUD client protocol corner cases (Python)
 - [MUDEventQueue](https://github.com/taranion/MUDEventQueue) - Java library that reads and writes Telnet and ANSI data as event streams
 - [mudlet-map-editor](https://delwing.github.io/mudlet-map-editor/) - Browser-based visual editor for Mudlet `.dat` map files; load, edit, and export maps with no install

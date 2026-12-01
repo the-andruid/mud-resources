@@ -1,6 +1,6 @@
 ---
 title: MUD Clients
-description: Downloadable, browser-based, mobile, and open-source clients for MU*.
+description: Downloadable, browser-based, mobile, and open-source clients you can use to play multi-user (MU*) games.
 ---
 
 Various clients you can use to play multi-user (MU\*) games.
