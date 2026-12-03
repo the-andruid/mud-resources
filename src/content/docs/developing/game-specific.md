@@ -22,6 +22,7 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [joashchee / coupler](https://github.com/joashchee/coupler) | Client | 2026-10 | Dedicated CoffeeMUD client built for blind and visually impaired players; a macOS-first Rust app, in development |
 | [kheppel71 / Eldoria](https://github.com/kheppel71/Eldoria) | Game | 2026-11 | Evennia-based fantasy MUD that reimplements the mechanics of classic Nightmare LPmud |
 | [kruton / lambdamoo-mcp](https://github.com/kruton/lambdamoo-mcp) | Tool | 2026-08 | MCP server giving coding agents semantic search over a LambdaMOO core database |
+| [leeshui049-cmd / zfxx-ai-mud](https://github.com/leeshui049-cmd/zfxx-ai-mud) | Game | 2026-12 | Chinese wuxia MUD bundling a FluffOS driver, a full LPC mudlib world, and an AI player gateway (MCP); docs in Chinese |
 | [LuminariMUD / luminariweb](https://github.com/LuminariMUD/luminariweb) | Client | 2026-07 | Browser client for LuminariMUD-compatible games; bridges to telnet and drives its display from MSDP |
 | [Mindwiped / Nebbie-Arcane-MUD-client](https://github.com/Mindwiped/Nebbie-Arcane-MUD-client) | Client | 2026-11 | Desktop MUD client made specifically for Nebbie Arcane, not a generic client; README targets macOS, Windows untested |
 | [mudlet-packages](https://github.com/Ailoman/mudlet-packages) | Plugin | 2026-08 | Mudlet package collection for Icesus MUD |
@@ -32,6 +33,7 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [Patras93 / soulbound-soundpack](https://github.com/Patras93/soulbound-soundpack) | Plugin | 2026-11 | Sound effects pack (OGG audio) for the Generic MUD client, tuned to Soulbound; Polish docs |
 | [Peptobiscotte / MUD](https://github.com/Peptobiscotte/MUD) | Game | 2026-11 | Go MUD server with CLI and Fyne GUI clients over a custom TCP protocol, RFC 42TAP |
 | [scottcmLFC20 / shattered-realms-clients](https://github.com/scottcmLFC20/shattered-realms-clients) | Plugin | 2026-11 | GMCP add-ons for Mudlet and MUSHclient for the Shattered Realms MUD |
+| [SeanRandall / quenzars-caverns-moo](https://github.com/SeanRandall/quenzars-caverns-moo) | Game | 2026-12 | Accessibility-first ToastStunt MOO port of Peter Lok's 1994 Visual Basic 3 game Quenzar's Caverns; public alpha |
 | [seikichin / -mud](https://github.com/seikichin/-mud) | Game | 2026-09 | Mudlib for 风云2005 (FY2005), a Chinese wuxia MUD, ported to FluffOS with MXP/GMCP support; docs in Chinese |
 | [shanebe-ai / Gallowmere](https://github.com/shanebe-ai/Gallowmere) | Game | 2026-10 | Dark fantasy MUD set in one walled river town, playable in a browser terminal or over telnet; LLM-voiced NPCs remember each player |
 | [shuteye4220 / AlterAeonBtSpeakClient](https://github.com/shuteye4220/AlterAeonBtSpeakClient) | Client | 2026-11 | Python client that runs the MUSH-Z sound pack's Lua scripts for Alter Aeon on a BTSpeak, with speech and braille output |
