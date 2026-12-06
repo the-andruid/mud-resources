@@ -18,6 +18,7 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [evennia-environment](https://github.com/FullCircleMUD/evennia-environment) | Library | 2026-09 | Terrain and weather library for Evennia; feature complete but untried against a real game |
 | [evennia-portal-multiplex](https://github.com/FullCircleMUD/evennia-portal-multiplex) | Library | 2026-09 | Lets multiple Evennia servers share one Portal, moving a player session between them without dropping the connection; early stage |
 | [fluffos-vscode](https://github.com/fluffos/fluffos-vscode) | Tool | 2026-07 | VS Code extension for LPC, backed by the FluffOS compiler |
+| [fugufish / alchemy-mud](https://github.com/fugufish/alchemy-mud) | Engine | 2026-12 | Elixir umbrella for the Alchemy engine, with a plugin loader and Telnet TCP listener; early, with placeholder components |
 | [FullCircleMUD / evennia-db-threads](https://github.com/FullCircleMUD/evennia-db-threads) | Library | 2026-10 | Python helper that runs Evennia database work off the reactor and closes the worker thread's database connections afterward |
 | [FullCircleMUD / evennia-message-bus](https://github.com/FullCircleMUD/evennia-message-bus) | Library | 2026-08 | Message bus letting separate Evennia game servers talk to each other |
 | [FullCircleMUD / evennia-survival](https://github.com/FullCircleMUD/evennia-survival) | Library | 2026-09 | Staged hunger and thirst meter library for Evennia, ticked by two clocks; working but untried against a real game |
