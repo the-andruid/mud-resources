@@ -9,6 +9,7 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 
 | Project | Type | Found | Description |
 | --- | --- | --- | --- |
+| [aard-aberrant / aard-rune](https://github.com/aard-aberrant/aard-rune) | Plugin | 2026-12 | Personal, modular configuration for playing Aardwolf in the Rune MUD client, written in Lua |
 | [Azimn / frankenstein-village](https://github.com/Azimn/frankenstein-village) | Game | 2026-10 | Design workspace for a persistent text world (MUD) for mixed AI and human players, built on Evennia; early design stage |
 | [cshoesmith / abermud4-graphical](https://github.com/cshoesmith/abermud4-graphical) | Client | 2026-12 | Web graphical client and WebSocket bridge for AberMUD IV with 1980s fantasy room art; shares the live world with telnet players |
 | [DaBurgermeista / MudForge-Icesus-Plugins](https://github.com/DaBurgermeista/MudForge-Icesus-Plugins) | Plugin | 2026-10 | Lua plugin set for the MudForge client, built for the MUD Icesus |
@@ -23,7 +24,9 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [kheppel71 / Eldoria](https://github.com/kheppel71/Eldoria) | Game | 2026-11 | Evennia-based fantasy MUD that reimplements the mechanics of classic Nightmare LPmud |
 | [kruton / lambdamoo-mcp](https://github.com/kruton/lambdamoo-mcp) | Tool | 2026-08 | MCP server giving coding agents semantic search over a LambdaMOO core database |
 | [leeshui049-cmd / zfxx-ai-mud](https://github.com/leeshui049-cmd/zfxx-ai-mud) | Game | 2026-12 | Chinese wuxia MUD bundling a FluffOS driver, a full LPC mudlib world, and an AI player gateway (MCP); docs in Chinese |
+| [liseo21 / Samsara-mushpack-port-to-mudlet](https://github.com/liseo21/Samsara-mushpack-port-to-mudlet) | Plugin | 2026-12 | InfernoMOO soundpack for Mudlet, ported from the MUSHclient pack and built to work with the NVDA screen reader |
 | [LuminariMUD / luminariweb](https://github.com/LuminariMUD/luminariweb) | Client | 2026-07 | Browser client for LuminariMUD-compatible games; bridges to telnet and drives its display from MSDP |
+| [mdrcode / halbarad](https://github.com/mdrcode/halbarad) | Client | 2026-12 | MUD client for MUME, written in Rust |
 | [Mindwiped / Nebbie-Arcane-MUD-client](https://github.com/Mindwiped/Nebbie-Arcane-MUD-client) | Client | 2026-11 | Desktop MUD client made specifically for Nebbie Arcane, not a generic client; README targets macOS, Windows untested |
 | [MudPilot / MudPilot](https://github.com/MudPilot/MudPilot) | Client | 2026-11 | MegaMUD-style automation client for MajorMUD with MME (MajorMUD Explorer) built in; distributed as a Windows zip from Releases |
 | [narixsu / dragonball-infinite-chaos](https://github.com/narixsu/dragonball-infinite-chaos) | Client | 2026-10 | Desktop MUD client preset to one server, malls-prada.tun.ply.gg:43666, for Dragonball: Infinite Chaos |
@@ -39,12 +42,13 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [skyphusion-labs / hollow-grid-py](https://github.com/skyphusion-labs/hollow-grid-py) | Server | 2026-07 | Python world-server node for The Hollow Grid federated MUD network |
 | [Summer-MUD](https://github.com/MayC1337/Summer-MUD) | Game | 2026-08 | Single-player MUD about a Chinese student's final month before the college entrance exam; a C++ university course project |
 | [szluyu99 / mud](https://github.com/szluyu99/mud) | Game | 2026-11 | Eight classic Chinese MUDs ported from GBK/MudOS to the current FluffOS driver, runnable with Docker or in a browser |
+| [szluyu99 / zjmud](https://github.com/szluyu99/zjmud) | Game | 2026-12 | Chinese-language port of the 书剑江湖 (zjmud) MUD from GBK/MudOS to FluffOS, with a browser single-player build and wiki |
 | [The-Keystone](https://github.com/WickedMediaSolutions/The-Keystone) | Server | 2026-09 | Server codebase for the MUD Rites of Passage: The Keystone, built on Evennia |
 | [TheBigMudowski](https://github.com/oldirtdog/TheBigMudowski) | Game | 2026-09 | Telnet MUD themed around The Big Lebowski; pick a class (The Dude, Walter, Donny) and walk a small text world |
 | [turing-lucas / mud-valinor-client-beta](https://github.com/turing-lucas/mud-valinor-client-beta) | Client | 2026-10 | Beta terminal client for the Valinor MUD, built in Python with curses |
+| [verolopez509wa / mume-tintin-kit](https://github.com/verolopez509wa/mume-tintin-kit) | Plugin | 2026-12 | TinTin++ companion kit for playing MUME on an always-on machine |
 | [volundmush / convergence](https://github.com/volundmush/convergence) | Game | 2026-10 | TypeScript/Deno MUSH server with TinyMUX-style softcode; the UrsaMU engine monorepo, not a playable game |
 | [volundmush / sharpcode](https://github.com/volundmush/sharpcode) | Library | 2026-12 | Rewrite of Volund's MUSHcode suite for SharpMUSH; development setup only, no systems ported yet |
 | [wengweng0312 / altar-aeon-mush-client-translation](https://github.com/wengweng0312/altar-aeon-mush-client-translation) | Plugin | 2026-10 | MUSHclient plugin that translates Alter Aeon output into Chinese for NVDA; still being organized for safe release, no auto-updater yet |
 | [Xenochi-vibe / typesekai-mudlet](https://github.com/Xenochi-vibe/typesekai-mudlet) | Plugin | 2026-10 | Mudlet mapper package with the whole TypeSekai MUD map, kept centred on you via GMCP |
 | [xeromus79 / Yodas-Harvesting-System](https://github.com/xeromus79/Yodas-Harvesting-System) | Plugin | 2026-10 | Manual and optional automatic harvesting reflex package for Achaea's Nexus client |
-| [zayarocks / zayaville](https://github.com/zayarocks/zayaville) | Game | 2026-09 | Practice/tutorial MUD for LPC and FluffOS |

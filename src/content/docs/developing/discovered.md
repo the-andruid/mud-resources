@@ -22,6 +22,7 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [FullCircleMUD / evennia-db-threads](https://github.com/FullCircleMUD/evennia-db-threads) | Library | 2026-10 | Python helper that runs Evennia database work off the reactor and closes the worker thread's database connections afterward |
 | [FullCircleMUD / evennia-message-bus](https://github.com/FullCircleMUD/evennia-message-bus) | Library | 2026-08 | Message bus letting separate Evennia game servers talk to each other |
 | [FullCircleMUD / evennia-survival](https://github.com/FullCircleMUD/evennia-survival) | Library | 2026-09 | Staged hunger and thirst meter library for Evennia, ticked by two clocks; working but untried against a real game |
+| [happyVC / evennia-llm-stack](https://github.com/happyVC/evennia-llm-stack) | Plugin | 2026-12 | Modular AI NPC runtime for Evennia with memory, world lore, and scheduled activity; LLM called only on player interaction; Chinese docs |
 | [hollowmere](https://github.com/Destynyle/hollowmere) | Server | 2026-09 | Multiplayer text adventure speaking RFC 42TAP, production rewrite of a 42 school project with browser WebSocket client and raw TCP for terminal players |
 | [Indr1d-C0ld / CthulhuMud](https://github.com/Indr1d-C0ld/CthulhuMud) | Game | 2026-09 | Faithful Italian port of the historic Lovecraftian MUD CthulhuMUD, rebuilt on Evennia without copying original code or text |
 | [jtnegrotto / ruddy](https://github.com/jtnegrotto/ruddy) | Server | 2026-11 | Toy MUD server written in Ruby |
@@ -37,7 +38,6 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [PICO-MUD](https://github.com/HendrikPetertje/PICO-MUD) | Server | 2026-09 | LambdaMOO-like text MUD server running natively on a Raspberry Pi Pico 2 W, hosting its own Wi-Fi hotspot and telnet server |
 | [PixelMUD (Keranik)](https://github.com/Keranik/PixelMUD) | Server | 2026-09 | C# .NET 8 port of ROM 2.4 / QuickMUD; ships stock QuickMUD areas so a fresh clone boots, and classic telnet clients still connect |
 | [prool / cwg-suntzu](https://github.com/prool/cwg-suntzu) | Server | 2026-11 | CircleMUD 3.1 codebase |
-| [RustMUD](https://github.com/Fiztba/RustMUD) | Server | 2026-09 | Rust rewrite of tbaMUD; keeps the original's commands, OLC, DG Scripts, and area files |
 | [ShaneMcGovern / evennia-mudification](https://github.com/ShaneMcGovern/evennia-mudification) | Engine | 2026-10 | YAML-defined world content engine for Evennia, and the game built on it |
 | [SindomeCorp / moo-in-javascript](https://github.com/SindomeCorp/moo-in-javascript) | Library | 2026-09 | Independent TypeScript/WASM interpreter embedding LambdaMOO/ToastStunt MOO code in Node and browser apps |
 | [SpiraMirabilis / familiar](https://github.com/SpiraMirabilis/familiar) | Client | 2026-11 | Rust client for MUDs, MUSHes, MUCKs and MOOs with GTK 4 and full-screen terminal apps, inspired by BeipMU |
@@ -48,9 +48,7 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [WillowMist / Mist](https://github.com/WillowMist/Mist) | Client | 2026-10 | Cross-platform MUD client in Rust with Pueblo markup support and themeable colors, with its own telnet, ANSI, and TinTin++ code |
 | [wmd](https://github.com/wand-lang/wmd) | Server | 2026-09 | MudOS-inspired user-programmable MUD written entirely in the Wand programming language |
 | [wrog / lmoo_progman](https://github.com/wrog/lmoo_progman) | Docs | 2026-11 | LambdaMOO Programmers' Manual source, built with a Makefile |
-| [yak0da / MUD-game](https://github.com/yak0da/MUD-game) | Game | 2026-09 | Multiplayer text MUD in Python on a 10x10 toroidal grid; place cowsay monsters, fight with weapons; README in Russian |
 | [yimogod / MudCode](https://github.com/yimogod/MudCode) | Client | 2026-09 | Cross-platform UI tool for MUD games, for Windows and Android |
-| [yippieyio / interruptingcow](https://github.com/yippieyio/interruptingcow) | Tool | 2026-09 | Design-phase plan for a daemon that holds MUSH/MUCK/MOO connections open with a PWA web client; no running software yet |
 
 ## Platforms
 
