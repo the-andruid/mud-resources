@@ -14,9 +14,7 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [cshoesmith / abermud4-graphical](https://github.com/cshoesmith/abermud4-graphical) | Client | 2026-12 | Web graphical client and WebSocket bridge for AberMUD IV with 1980s fantasy room art; shares the live world with telnet players |
 | [DaBurgermeista / MudForge-Icesus-Plugins](https://github.com/DaBurgermeista/MudForge-Icesus-Plugins) | Plugin | 2026-10 | Lua plugin set for the MudForge client, built for the MUD Icesus |
 | [dr-companion](https://github.com/dancockrell/dr-companion) | Tool | 2026-08 | Desktop control panel for the DragonRealms Lich automation script |
-| [drewp2022 / nomad-dungeon](https://github.com/drewp2022/nomad-dungeon) | Game | 2026-09 | Persistent multiplayer fantasy dungeon game for NomadNet, using each player's LXMF address as their permanent ID |
 | [FesterHead / aardwolf-mud-stuff](https://github.com/FesterHead/aardwolf-mud-stuff) | Plugin | 2026-08 | MUSHclient plugins and utilities for Aardwolf |
-| [FullCircleMUD / evennia-logging-extension](https://github.com/FullCircleMUD/evennia-logging-extension) | Library | 2026-09 | Logging shim for Evennia libraries that must log before the reactor starts; scaffold only, no code yet |
 | [hilorioze / mud](https://github.com/hilorioze/mud) | Game | 2026-10 | Small multiplayer text game over telnet about relighting a dark lighthouse on Gull Rock; the island resets after each round |
 | [hollow-grid-c](https://github.com/skyphusion-labs/hollow-grid-c) | Server | 2026-07 | C world-server node for The Hollow Grid federated MUD network |
 | [Hunter-Meares / rome-the-eternal-city](https://github.com/Hunter-Meares/rome-the-eternal-city) | Game | 2026-10 | Roman roleplay MUD built on Evennia, set at the height of the Roman Empire; in player testing |

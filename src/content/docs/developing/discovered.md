@@ -16,12 +16,11 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [dhoelzer / RustyMud](https://github.com/dhoelzer/RustyMud) | Driver | 2026-11 | From-scratch Rust reimplementation of the LDMud LPC driver, with a minimal runnable example mudlib |
 | [dlozeve / mud](https://github.com/dlozeve/mud) | Game | 2026-11 | Multi-user dungeon in Gleam on Erlang/OTP, with a process per player, room, and NPC; built to learn OTP concurrency |
 | [evennia-environment](https://github.com/FullCircleMUD/evennia-environment) | Library | 2026-09 | Terrain and weather library for Evennia; feature complete but untried against a real game |
-| [evennia-portal-multiplex](https://github.com/FullCircleMUD/evennia-portal-multiplex) | Library | 2026-09 | Lets multiple Evennia servers share one Portal, moving a player session between them without dropping the connection; early stage |
 | [fluffos-vscode](https://github.com/fluffos/fluffos-vscode) | Tool | 2026-07 | VS Code extension for LPC, backed by the FluffOS compiler |
 | [fugufish / alchemy-mud](https://github.com/fugufish/alchemy-mud) | Engine | 2026-12 | Elixir umbrella for the Alchemy engine, with a plugin loader and Telnet TCP listener; early, with placeholder components |
 | [FullCircleMUD / evennia-db-threads](https://github.com/FullCircleMUD/evennia-db-threads) | Library | 2026-10 | Python helper that runs Evennia database work off the reactor and closes the worker thread's database connections afterward |
-| [FullCircleMUD / evennia-message-bus](https://github.com/FullCircleMUD/evennia-message-bus) | Library | 2026-08 | Message bus letting separate Evennia game servers talk to each other |
 | [FullCircleMUD / evennia-survival](https://github.com/FullCircleMUD/evennia-survival) | Library | 2026-09 | Staged hunger and thirst meter library for Evennia, ticked by two clocks; working but untried against a real game |
+| [gneissguise / RotMud](https://github.com/gneissguise/RotMud) | Game | 2026-12 | C# / .NET port of RoT v1.4 (Rivers of Time), a classic MUD engine, with a browser xterm.js client over WebSocket |
 | [happyVC / evennia-llm-stack](https://github.com/happyVC/evennia-llm-stack) | Plugin | 2026-12 | Modular AI NPC runtime for Evennia with memory, world lore, and scheduled activity; LLM called only on player interaction; Chinese docs |
 | [hollowmere](https://github.com/Destynyle/hollowmere) | Server | 2026-09 | Multiplayer text adventure speaking RFC 42TAP, production rewrite of a 42 school project with browser WebSocket client and raw TCP for terminal players |
 | [Indr1d-C0ld / CthulhuMud](https://github.com/Indr1d-C0ld/CthulhuMud) | Game | 2026-09 | Faithful Italian port of the historic Lovecraftian MUD CthulhuMUD, rebuilt on Evennia without copying original code or text |
@@ -44,6 +43,7 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [steriledevelopment / MudCrawler](https://github.com/steriledevelopment/MudCrawler) | Client | 2026-11 | Native Windows MUD client in C++17 (Win32), one static .exe with an auto-mapper from GMCP Room.Info; early development |
 | [theasciiverse / lera](https://github.com/theasciiverse/lera) | Client | 2026-11 | Terminal MUD client in Rust with a built-in world picker, for Linux, macOS and Windows |
 | [vdhome-be / mudderd](https://github.com/vdhome-be/mudderd) | Tool | 2026-11 | Model-agnostic command-line bridge that lets an LLM agent play a MUD while a human approves and monitors every action |
+| [victorabda / mud4all](https://github.com/victorabda/mud4all) | Client | 2026-12 | Free accessible MUD client for screen reader users, keyboard-driven, in Portuguese, Spanish and English |
 | [Vyttle-LLC / mudling](https://github.com/Vyttle-LLC/mudling) | Client | 2026-11 | Open-source MUD client for macOS, Windows and Linux with telnet, GMCP and MCCP2; syncs settings to a Git repository you own |
 | [WillowMist / Mist](https://github.com/WillowMist/Mist) | Client | 2026-10 | Cross-platform MUD client in Rust with Pueblo markup support and themeable colors, with its own telnet, ANSI, and TinTin++ code |
 | [wmd](https://github.com/wand-lang/wmd) | Server | 2026-09 | MudOS-inspired user-programmable MUD written entirely in the Wand programming language |
