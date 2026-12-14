@@ -19,3 +19,6 @@ const ogImageUrl = new URL(og.src, Astro.site).href;
 
 <!-- Litlyx analytics -->
 <script is:inline defer data-workspace="67abefacdf60f80d6a891f13" src="https://cdn.jsdelivr.net/npm/litlyx-js@latest/browser/litlyx.js"></script>
+
+<!-- Umami analytics, loaded first-party through the /_u/ forwarder -->
+<script is:inline defer src="/_u/x.js" data-website-id="58c575ce-42a2-42a3-bd5e-4473f91c26b3"></script>
