@@ -32,13 +32,13 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [Nindomud](https://github.com/Biran1988/Nindomud) | Server | 2026-09 | Naruto-inspired multiplayer text RPG in Python with SMAUG-style builder commands and jutsu-based combat |
 | [Patras93 / soulbound-soundpack](https://github.com/Patras93/soulbound-soundpack) | Plugin | 2026-11 | Sound effects pack (OGG audio) for the Generic MUD client, tuned to Soulbound; Polish docs |
 | [Peptobiscotte / MUD](https://github.com/Peptobiscotte/MUD) | Game | 2026-11 | Go MUD server with CLI and Fyne GUI clients over a custom TCP protocol, RFC 42TAP |
+| [robertoshiu / fss-mud](https://github.com/robertoshiu/fss-mud) | Game | 2026-12 | Traditional Chinese text MUD mixing Five Star Stories, wuxia, and cultivation; Node.js telnet server or standalone HTML |
 | [scottcmLFC20 / shattered-realms-clients](https://github.com/scottcmLFC20/shattered-realms-clients) | Plugin | 2026-11 | GMCP add-ons for Mudlet and MUSHclient for the Shattered Realms MUD |
 | [SeanRandall / quenzars-caverns-moo](https://github.com/SeanRandall/quenzars-caverns-moo) | Game | 2026-12 | Accessibility-first ToastStunt MOO port of Peter Lok's 1994 Visual Basic 3 game Quenzar's Caverns; public alpha |
 | [seikichin / -mud](https://github.com/seikichin/-mud) | Game | 2026-09 | Mudlib for 风云2005 (FY2005), a Chinese wuxia MUD, ported to FluffOS with MXP/GMCP support; docs in Chinese |
 | [shanebe-ai / Gallowmere](https://github.com/shanebe-ai/Gallowmere) | Game | 2026-10 | Dark fantasy MUD set in one walled river town, playable in a browser terminal or over telnet; LLM-voiced NPCs remember each player |
 | [shuteye4220 / AlterAeonBtSpeakClient](https://github.com/shuteye4220/AlterAeonBtSpeakClient) | Client | 2026-11 | Python client that runs the MUSH-Z sound pack's Lua scripts for Alter Aeon on a BTSpeak, with speech and braille output |
 | [skyphusion-labs / hollow-grid-py](https://github.com/skyphusion-labs/hollow-grid-py) | Server | 2026-07 | Python world-server node for The Hollow Grid federated MUD network |
-| [Summer-MUD](https://github.com/MayC1337/Summer-MUD) | Game | 2026-08 | Single-player MUD about a Chinese student's final month before the college entrance exam; a C++ university course project |
 | [szluyu99 / mud](https://github.com/szluyu99/mud) | Game | 2026-11 | Eight classic Chinese MUDs ported from GBK/MudOS to the current FluffOS driver, runnable with Docker or in a browser |
 | [szluyu99 / zjmud](https://github.com/szluyu99/zjmud) | Game | 2026-12 | Chinese-language port of the 书剑江湖 (zjmud) MUD from GBK/MudOS to FluffOS, with a browser single-player build and wiki |
 | [The-Keystone](https://github.com/WickedMediaSolutions/The-Keystone) | Server | 2026-09 | Server codebase for the MUD Rites of Passage: The Keystone, built on Evennia |
@@ -50,3 +50,4 @@ Dev tools and resources for specific multi-user (MU*) games. Like the [watchlist
 | [wengweng0312 / altar-aeon-mush-client-translation](https://github.com/wengweng0312/altar-aeon-mush-client-translation) | Plugin | 2026-10 | MUSHclient plugin that translates Alter Aeon output into Chinese for NVDA; still being organized for safe release, no auto-updater yet |
 | [Xenochi-vibe / typesekai-mudlet](https://github.com/Xenochi-vibe/typesekai-mudlet) | Plugin | 2026-10 | Mudlet mapper package with the whole TypeSekai MUD map, kept centred on you via GMCP |
 | [xeromus79 / Yodas-Harvesting-System](https://github.com/xeromus79/Yodas-Harvesting-System) | Plugin | 2026-10 | Manual and optional automatic harvesting reflex package for Achaea's Nexus client |
+| [zhtxiii / mud-player](https://github.com/zhtxiii/mud-player) | Archive | 2026-12 | Chinese-language write-up and evidence archive of a telnet bot that trained a character in the ES2 (东方故事Ⅱ) mudlib to beat one boss |

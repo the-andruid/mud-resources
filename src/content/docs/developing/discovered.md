@@ -27,6 +27,7 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [jtnegrotto / ruddy](https://github.com/jtnegrotto/ruddy) | Server | 2026-11 | Toy MUD server written in Ruby |
 | [jwmarsden / moocat](https://github.com/jwmarsden/moocat) | Client | 2026-11 | MOO client built around local editing; @edit opens verbs in tabs with MOO syntax highlighting, speaking MCP 2.1 and 1.0 simpleedit |
 | [lude2001 / wxlm](https://github.com/lude2001/wxlm) | Engine | 2026-11 | Chinese wuxia (martial arts) MUD mudlib source for FluffOS (LPC), from the 武侠黎明 (Wuxia Dawn) team; docs in Chinese |
+| [maldorne / mud-directory](https://github.com/maldorne/mud-directory) | Tool | 2026-12 | Curated, ad-free directory of running MUDs in JSON, shared by MUD clients such as telnetica and mud-web-client |
 | [Mercciii / mud](https://github.com/Mercciii/mud) | Server | 2026-10 | Full-featured fork of 中华英雄MUD mudlib for FluffOS v2017 with a live game; the bug-free base version is oiuv/mud |
 | [mmcdole / tether](https://github.com/mmcdole/tether) | Client | 2026-10 | Android MUD client that stays connected with the screen off |
 | [musicmyxtress / MUDBall](https://github.com/musicmyxtress/MUDBall) | Client | 2026-11 | Accessible Windows MUD client that works out of the box with JAWS and NVDA; sound packs and triggers need no scripting |
