@@ -76,6 +76,7 @@ Available on GitHub in various forms (not recommended for beginners):
 | [Python MUD Client](https://github.com/brandishedarts85/Python-Mud-Client) | |
 | [Savitar 1.4.0 source](https://github.com/jkoutavas/savitar140) | Original v1.x macOS MUSH client source |
 | [SharpClient](https://github.com/SharpMUSH/SharpClient) | .NET MAUI Blazor Hybrid client for connecting to MUSH/MUD servers over telnet |
+| [tintito](https://github.com/Bekkenes/tintito) | Pocket-sized client: an ANSI terminal in a PWA plus a small Bun bridge for raw telnet (JavaScript) |
 | [Wayfarer](https://github.com/Fiztba/Wayfarer) | Windows client with MXP, MSP sound, and an auto-mapper; installer on the releases page |
 
 ## Retired

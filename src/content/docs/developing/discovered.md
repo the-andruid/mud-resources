@@ -10,7 +10,6 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | Project | Type | Found | Description |
 | --- | --- | --- | --- |
 | [aqvil / NewMUD](https://github.com/aqvil/NewMUD) | Client | 2026-11 | Free, open-source Windows MUD client in the spirit of the classic GMud, simple like the old days |
-| [Bekkenes / tintito](https://github.com/Bekkenes/tintito) | Client | 2026-10 | Pocket-sized MUD client: an ANSI terminal in a PWA plus a small Bun bridge for raw telnet |
 | [BieXiang6 / mud-agent](https://github.com/BieXiang6/mud-agent) | Client | 2026-08 | Cross-platform client for Chinese MUD games with a built-in AI agent; not a generic telnet client |
 | [davidmbills-cmyk / Mortal-Realms-MUD](https://github.com/davidmbills-cmyk/Mortal-Realms-MUD) | Archive | 2026-10 | Preserved source for Mortal Realms MUD (MrMUD v1.4, 1993), a heavily modified Merc-lineage C codebase; a historical archive |
 | [dhoelzer / RustyMud](https://github.com/dhoelzer/RustyMud) | Driver | 2026-11 | From-scratch Rust reimplementation of the LDMud LPC driver, with a minimal runnable example mudlib |
@@ -49,7 +48,6 @@ Recently discovered projects that may be of interest but don't yet have a histor
 | [WillowMist / Mist](https://github.com/WillowMist/Mist) | Client | 2026-10 | Cross-platform MUD client in Rust with Pueblo markup support and themeable colors, with its own telnet, ANSI, and TinTin++ code |
 | [wmd](https://github.com/wand-lang/wmd) | Server | 2026-09 | MudOS-inspired user-programmable MUD written entirely in the Wand programming language |
 | [wrog / lmoo_progman](https://github.com/wrog/lmoo_progman) | Docs | 2026-11 | LambdaMOO Programmers' Manual source, built with a Makefile |
-| [yimogod / MudCode](https://github.com/yimogod/MudCode) | Client | 2026-09 | Cross-platform UI tool for MUD games, for Windows and Android |
 
 ## Platforms
 
