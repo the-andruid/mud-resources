@@ -9,20 +9,23 @@ Recently discovered projects that may be of interest but don't yet have a histor
 
 | Project | Type | Found | Description |
 | --- | --- | --- | --- |
+| [angstpunk-code / STORM](https://github.com/angstpunk-code/STORM) | Tool | 2026-12 | Desktop area editor for SmaugFUSS built in Python and PySide6, with a 2D world map and a walkthrough playtest mode |
 | [aqvil / NewMUD](https://github.com/aqvil/NewMUD) | Client | 2026-11 | Free, open-source Windows MUD client in the spirit of the classic GMud, simple like the old days |
 | [BieXiang6 / mud-agent](https://github.com/BieXiang6/mud-agent) | Client | 2026-08 | Cross-platform client for Chinese MUD games with a built-in AI agent; not a generic telnet client |
+| [bogataj / Mudlet-PromptLine](https://github.com/bogataj/Mudlet-PromptLine) | Plugin | 2026-12 | Unofficial Lua package for Mudlet that shows a read-only prompt beside the command line; alpha, needs a Mudlet Public Test Build |
+| [chasecichorz / sona-mud](https://github.com/chasecichorz/sona-mud) | Client | 2026-12 | Accessible MUD and MOO client with Steam Audio 3D sound and MUSHclient soundpack support, split out of Sona Linux |
 | [davidmbills-cmyk / Mortal-Realms-MUD](https://github.com/davidmbills-cmyk/Mortal-Realms-MUD) | Archive | 2026-10 | Preserved source for Mortal Realms MUD (MrMUD v1.4, 1993), a heavily modified Merc-lineage C codebase; a historical archive |
 | [dhoelzer / RustyMud](https://github.com/dhoelzer/RustyMud) | Driver | 2026-11 | From-scratch Rust reimplementation of the LDMud LPC driver, with a minimal runnable example mudlib |
 | [dlozeve / mud](https://github.com/dlozeve/mud) | Game | 2026-11 | Multi-user dungeon in Gleam on Erlang/OTP, with a process per player, room, and NPC; built to learn OTP concurrency |
 | [evennia-environment](https://github.com/FullCircleMUD/evennia-environment) | Library | 2026-09 | Terrain and weather library for Evennia; feature complete but untried against a real game |
+| [evokaz / mushr](https://github.com/evokaz/mushr) | Client | 2026-12 | Rust terminal client for MUSH, MUD and MUX worlds, with a separate command editor, history, and scrollback for each connection |
 | [fluffos-vscode](https://github.com/fluffos/fluffos-vscode) | Tool | 2026-07 | VS Code extension for LPC, backed by the FluffOS compiler |
 | [fugufish / alchemy-mud](https://github.com/fugufish/alchemy-mud) | Engine | 2026-12 | Elixir umbrella for the Alchemy engine, with a plugin loader and Telnet TCP listener; early, with placeholder components |
 | [FullCircleMUD / evennia-db-threads](https://github.com/FullCircleMUD/evennia-db-threads) | Library | 2026-10 | Python helper that runs Evennia database work off the reactor and closes the worker thread's database connections afterward |
-| [FullCircleMUD / evennia-survival](https://github.com/FullCircleMUD/evennia-survival) | Library | 2026-09 | Staged hunger and thirst meter library for Evennia, ticked by two clocks; working but untried against a real game |
 | [gneissguise / RotMud](https://github.com/gneissguise/RotMud) | Game | 2026-12 | C# / .NET port of RoT v1.4 (Rivers of Time), a classic MUD engine, with a browser xterm.js client over WebSocket |
 | [happyVC / evennia-llm-stack](https://github.com/happyVC/evennia-llm-stack) | Plugin | 2026-12 | Modular AI NPC runtime for Evennia with memory, world lore, and scheduled activity; LLM called only on player interaction; Chinese docs |
 | [hollowmere](https://github.com/Destynyle/hollowmere) | Server | 2026-09 | Multiplayer text adventure speaking RFC 42TAP, production rewrite of a 42 school project with browser WebSocket client and raw TCP for terminal players |
-| [Indr1d-C0ld / CthulhuMud](https://github.com/Indr1d-C0ld/CthulhuMud) | Game | 2026-09 | Faithful Italian port of the historic Lovecraftian MUD CthulhuMUD, rebuilt on Evennia without copying original code or text |
+| [iLPdev / nowplaying](https://github.com/iLPdev/nowplaying) | Plugin | 2026-12 | Mudlet package that announces your currently scrobbling track to a game channel when you type an alias; ListenBrainz or Last.fm |
 | [jtnegrotto / ruddy](https://github.com/jtnegrotto/ruddy) | Server | 2026-11 | Toy MUD server written in Ruby |
 | [jwmarsden / moocat](https://github.com/jwmarsden/moocat) | Client | 2026-11 | MOO client built around local editing; @edit opens verbs in tabs with MOO syntax highlighting, speaking MCP 2.1 and 1.0 simpleedit |
 | [lude2001 / wxlm](https://github.com/lude2001/wxlm) | Engine | 2026-11 | Chinese wuxia (martial arts) MUD mudlib source for FluffOS (LPC), from the 武侠黎明 (Wuxia Dawn) team; docs in Chinese |

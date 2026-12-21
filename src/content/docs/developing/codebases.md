@@ -38,6 +38,7 @@ Various game engines, the primary languages they're written in, and links to rep
 | [GoMud](https://github.com/GoMudEngine/GoMud) | [Go](https://go.dev/) | [Read the interview with Volte6](https://writing-games.org/gomud-text-game-engine/) |
 | [Graphic MUD](https://taranion.bitbucket.io/graphicmud/) | Java | |
 | [GRIM](https://github.com/gvanderest/grim) | Rust | Engine behind Grimtide MUD |
+| [Indr1d-C0ld/CthulhuMud](https://github.com/Indr1d-C0ld/CthulhuMud) | Python | Italian-language port of the historic Lovecraftian CthulhuMUD, built on Evennia |
 | [LambdaMOO](https://lisdude.com/moo/) | C | [GitHub](https://github.com/wrog/lambdamoo). [Programming Guide on GitHub](https://github.com/sevenecks/lambda-moo-programming) |
 | [LDMud](https://www.ldmud.eu/) | C | [GitHub](https://github.com/ldmud/ldmud) |
 | [lore](https://github.com/i-am-tanni/lore) | Gleam | MUD server written in Gleam |
