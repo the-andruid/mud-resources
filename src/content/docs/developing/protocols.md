@@ -42,6 +42,7 @@ Miscellaneous tools useful for MU* development:
 - [MUDBOX](https://mudbox.frenzykitty.workers.dev/) - MUD mapping and dialog tool
 - [mudclarity](https://github.com/rezalas/mudclarity) - Visualization tool for MUD area files (Odin)
 - [mudclient-test-server](https://github.com/Cryosphere-MUD/mudclient-test-server) - Menu-based test server for exercising MUD client protocol corner cases (Python)
+- [mudderd](https://github.com/vdhome-be/mudderd) - Model-agnostic command-line bridge that lets an LLM agent play a MUD while a human approves and monitors every action (Python)
 - [MUDEventQueue](https://github.com/taranion/MUDEventQueue) - Java library that reads and writes Telnet and ANSI data as event streams
 - [mudlet-map-editor](https://delwing.github.io/mudlet-map-editor/) - Browser-based visual editor for Mudlet `.dat` map files; load, edit, and export maps with no install
 - [MudletMCVP](https://github.com/mpconley/MudletMCVP) - Mudlet package implementing the MUD Client Vocabulary Protocol (MCVP) over GMCP (Lua)
@@ -61,4 +62,5 @@ Miscellaneous tools useful for MU* development:
 
 - [Awesome MUDs](https://github.com/maldorne/awesome-muds) - Curated list of MUD codebases, libraries, and other links
 - [Improving Heuristics](https://www.redblobgames.com/pathfinding/heuristics/differential.html) - Amit Patel's interactive Red Blob Games tutorial on speeding up A* pathfinding with landmark-based differential heuristics; handy for speedwalking and NPC movement over room graphs
+- [LambdaMOO Programmers' Manual source](https://github.com/wrog/lmoo_progman) - Source for the LambdaMOO Programmers' Manual, built with a Makefile; useful for anyone writing MOO code
 - [The Skotos Proximity System](https://www.skotos.net/articles/proximitysystem.html) - Design spec for sub-room spatial positioning; potentially useful for other devs looking to do something similar

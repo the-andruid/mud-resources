@@ -17,4 +17,4 @@ Helpful tools and references for building specific multi-user (MU*) games. For d
 
 | Project | Type | Found | Description |
 | --- | --- | --- | --- |
-| [SilmarilMud / editit](https://github.com/SilmarilMud/editit) | Tool | 2026-08 | Area editor for Silmaril MUD |
+

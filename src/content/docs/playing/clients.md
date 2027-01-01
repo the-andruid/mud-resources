@@ -50,6 +50,7 @@ Clients that can be used on your smartphone:
 | [MudForge](https://mudforge.org/) | iOS, [App Store listing](https://apps.apple.com/us/app/mudforge/id6758458444) |
 | [MUDlark](https://testflight.apple.com/join/w8BUhwcQ) | iOS, currently in open beta |
 | MUDMonster | iOS, [App Store listing](https://apps.apple.com/us/app/mudmonster-mud-client/id6762086513) |
+| Waypoint | iOS, [App Store listing](https://apps.apple.com/us/app/waypoint-multiplayer-text-rpg/id6818783299); connects to any host and port, with a map, aliases, and searchable logs |
 
 ## On GitHub
 
